@@ -20,7 +20,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">The Hacker News community in your city</div>
+                                <div class="title">Long Live Anna's Archive</div>
                                 <div class="date">18 Dec 2026</div>
                             </div>
                         </div>
@@ -29,7 +29,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</div>
+                                <div class="title">Contabo got pwned. How bad is it? They'd like to know too</div>
                                 <div class="date">18 Dec 2026</div>
                             </div>
                         </div>
@@ -38,8 +38,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Mistral 5 Nano and Flash</div>
-                                <div class="date">17 Dec 2026</div>
+                                <div class="title">Using Apple's foundation models in Wolfram Language sessions</div>
+                                <div class="date">18 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -47,8 +47,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Bill C-22's passage is a generational mistake</div>
-                                <div class="date">17 Dec 2026</div>
+                                <div class="title">Lies, Damned Lies, and AI Benchmarks</div>
+                                <div class="date">18 Dec 2026</div>
                             </div>
                         </div>
                     </section>
